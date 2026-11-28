@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
     deviceSizes: [384, 640, 828, 1080, 1440, 1920],
     imageSizes: [],
   },
+  experimental: {
+    // Remind about Next.js releases that fix a published security advisory.
+    agentUpgrade: 'security',
+  },
 };
 
 // Blog posts are MDX files in src/content/blog. Plugins are named as strings so Turbopack can load them.
